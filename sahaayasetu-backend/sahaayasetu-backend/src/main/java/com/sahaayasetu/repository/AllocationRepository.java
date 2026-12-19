@@ -1,0 +1,7 @@
+package com.sahaayasetu.repository;
+
+import com.sahaayasetu.entity.Allocation;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+public interface AllocationRepository extends JpaRepository<Allocation, Long> {
+}
